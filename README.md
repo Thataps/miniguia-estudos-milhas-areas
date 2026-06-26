@@ -1,5 +1,7 @@
 # Miniguia de Estudos: Milhas Aéreas para Iniciantes
 
+> 🚀 **Acesse o projeto original completo aqui:** NotebookLM - Caderno Temático de Milhas Aéreas - https://notebooklm.google.com/notebook/580f2344-12f3-449a-a66b-2949dd90c245
+
 ## 🎯 Contexto e Objetivos
 A escolha do tema **"Milhas Aéreas para Iniciantes"** surgiu de uma paixão pessoal por viagens e da busca constante por estratégias que viabilizem voar de forma muito mais econômica. O objetivo principal deste caderno temático é democratizar o acesso a esse conhecimento, servindo como um guia prático para que qualquer pessoa iniciante consiga compreender os mecanismos de acúmulo de pontuação, otimizando seus gastos diários para transformá-los em experiências de viagem.
 
